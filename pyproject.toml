@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sleeksss-rowdiff"
+version = "0.1.0"
+description = "Compare CSV records by key and see which cells changed."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+rowdiff = "rowdiff.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Sleeksss/rowdiff"
+Issues = "https://github.com/Sleeksss/rowdiff/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
